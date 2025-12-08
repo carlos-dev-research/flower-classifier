@@ -1,11 +1,28 @@
 # flower-classifier
-Flower Classifier using Deep Learning and Pretrained Models
+This project implements a **flower image classifier** using **deep learning and pretrained CNN models** with PyTorch. It supports **training on custom datasets** and **making predictions on new images**. 
+
+## Sample prediction
+![Prediction](./prediction.png)
+
+## Suported Models
+- vgg11
+- vgg13
+- vgg16
+- vgg19
+- densenet121
+- densenet169
+- densenet201
+- resnet18
+- resnet34
+- resnet50
+- resnet101
+- resnet152
+- alexnet
 
 # Scripts Usage
-The Scripts can be use to fine tune different classification model on different dataset. See [notebook](./notes.ipynb)
+The scripts can be used to fine-tune different classification models on different datasets. See [notebook](./notes.ipynb)
 
-# Sample prediction
-![Prediction](./prediction.png)
+
 
 ## train.py
 **Description:** Train a new network on a data set, and prints out training loss, validation loss, and validation accuracy as the network trains.
