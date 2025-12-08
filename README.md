@@ -1,2 +1,40 @@
 # flower-classifier
 Flower Classifier using Deep Learning and Pretrained Models
+
+# Scripts Usage
+The Scripts can be use to fine tune different classification model on different dataset. See [notebook](./notes.ipynb)
+
+# Sample prediction
+![Prediction](./prediction.png)
+
+## train.py
+**Description:** Train a new network on a data set, and prints out training loss, validation loss, and validation accuracy as the network trains.
+
+**Basic usage:** ```python train.py data_directory```
+
+**Sample usage:**
+```python
+python train.py flowers --save_dir "checkpoints" --arch "vgg16" --learning_rate 0.001 --hidden_units 512 --epochs 10 --device cuda
+```
+
+**Options:**
+- save_dir
+- arch
+- learning_rate
+- hidden_units
+- epochs
+- device
+
+## predict.py
+**Description:** Predict flower name from an image with predict.py along with the probability of that name. That is, you'll pass in a single image /path/to/image and return the flower name and class probability.
+
+**Basic usage:** ```python predict.py /path/to/image checkpoint```
+
+**Sample usage:**
+```python
+python predict.py flowers/test/1/image_06743.jpg checkpoints/checkpoint_vgg16.pth --top_k 4 --category_names cat_to_name.json
+```
+**Options:**
+- top_k
+- category_names
+- device
