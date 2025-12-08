@@ -55,3 +55,8 @@ python predict.py flowers/test/1/image_06743.jpg checkpoints/checkpoint_vgg16.pt
 - top_k
 - category_names
 - device
+
+
+# Notes
+- Special thanks to Udacity for providing the [Dataset](https://s3.amazonaws.com/content.udacity-data.com/nd089/flower_data.tar.gz).
+- The models and libraries used are subject to their own license agreements.
